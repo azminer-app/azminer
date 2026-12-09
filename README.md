@@ -15,11 +15,11 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078D4?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B)](#windows)
 [![Linux](https://img.shields.io/badge/Linux-x86__64-FCC624?logo=linux&logoColor=black)](#linux)
 [![HiveOS](https://img.shields.io/badge/HiveOS-custom%20miner-1E2A38)](#hiveos)
-[![Coins](https://img.shields.io/badge/coins-Pearl%20%C2%B7%20Quantus%20%C2%B7%20Vearl%20%C2%B7%20Parano1d%20%C2%B7%20NEB-8A5CF6)](#supported-coins--dev-fees)
+[![Coins](https://img.shields.io/badge/coins-Pearl%20%C2%B7%20Quantus%20%C2%B7%20Vearl%20%C2%B7%20Parano1d%20%C2%B7%20NEB%20%C2%B7%20BTX-8A5CF6)](#supported-coins--dev-fees)
 
 </div>
 
-AZminer is an NVIDIA GPU miner for Pearl, Quantus, Vearl, Parano1d and NEB. Paste your wallet and start mining in minutes on Windows, Linux or HiveOS. Pool failover, a watchdog and temperature protection keep it running day and night.
+AZminer is an NVIDIA GPU miner for Pearl, Quantus, Vearl, Parano1d, NEB and BTX. Paste your wallet and start mining in minutes on Windows, Linux or HiveOS. Pool failover, a watchdog and temperature protection keep it running day and night.
 
 Download the latest build from [Releases](https://github.com/azminer-app/azminer/releases/latest) or [azminer.app](https://azminer.app).
 
@@ -41,7 +41,7 @@ Download the latest build from [Releases](https://github.com/azminer-app/azminer
 
 ## Highlights
 
-- **Five coins, one miner:** Pearl, Quantus, Vearl, Parano1d and NEB. Switch coin by changing `-a`.
+- **Six coins, one miner:** Pearl, Quantus, Vearl, Parano1d, NEB and BTX. Switch coin by changing `-a`.
 - **Native NVIDIA:** built for RTX 20 to RTX 50 series (Turing to Blackwell), plus CMP cards on Linux.
 - **Overclocking built in:** core clock lock, memory clock lock, offsets, power limit and fan control per GPU. No separate OC tool.
 - **Keeps running:** backup pool failover, stall watchdog, temperature pause and resume, daily schedule.
@@ -56,7 +56,7 @@ Linux: copy one line, replace `YOUR_WALLET` with your address, run. On Windows, 
 <summary><strong>Pearl (PRL)</strong></summary>
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64 && chmod +x azminer && \
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
 ./azminer -a pearl -o prl.kryptex.network:7048 -u YOUR_WALLET.rig1
 ```
 
@@ -66,7 +66,7 @@ curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.
 <summary><strong>Quantus</strong></summary>
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64 && chmod +x azminer && \
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
 ./azminer -a quantus -o qtc.kryptex.network:7049 -u YOUR_WALLET.rig1
 ```
 
@@ -76,7 +76,7 @@ curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.
 <summary><strong>Vearl</strong></summary>
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64 && chmod +x azminer && \
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
 ./azminer -a vearl -o pool.vearl.org:3333 -u YOUR_WALLET.rig1
 ```
 
@@ -86,7 +86,7 @@ curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.
 <summary><strong>Parano1d</strong></summary>
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64 && chmod +x azminer && \
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
 ./azminer -a parano1d -o stratum+ssl://stratum.innovlab.cc:19601 -u YOUR_WALLET.rig1
 ```
 
@@ -96,8 +96,18 @@ curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.
 <summary><strong>NEB</strong></summary>
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64 && chmod +x azminer && \
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
 ./azminer -a neb -o neb.suprnova.cc:7804 -u YOUR_WALLET.rig1
+```
+
+</details>
+
+<details>
+<summary><strong>BTX</strong></summary>
+
+```bash
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64 && chmod +x azminer && \
+./azminer -a btx -o btx-pool.com:3334 -u YOUR_WALLET.rig1
 ```
 
 </details>
@@ -123,8 +133,8 @@ Create a flight sheet: Coin **PRL**, your wallet, Pool **Configure in miner**, M
 | Field | Value |
 | --- | --- |
 | Miner name | `azminer` |
-| Installation URL | `https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6.tar.gz` |
-| Hash algorithm | `pearlhash` (other coins: `quantus`, `vearl`, `parano1d`, `neb`) |
+| Installation URL | `https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7.tar.gz` |
+| Hash algorithm | `pearlhash` (other coins: `quantus`, `vearl`, `parano1d`, `neb`, `btx`) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `prl.kryptex.network:7048` |
 | Extra config arguments | leave empty to start; later add any [option](#options), e.g. `-lcc 1500 -lmc 810` |
@@ -152,7 +162,7 @@ The file downloads AZminer, checks its SHA-256, starts mining and restarts the m
 
 **Option 2 · ZIP package**
 
-1. Download the [Windows ZIP](https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-windows-x86_64.zip) and extract it to a folder without spaces, such as `C:\azminer`.
+1. Download the [Windows ZIP](https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-windows-x86_64.zip) and extract it to a folder without spaces, such as `C:\azminer`.
 2. Right-click `start-pearl.bat`, choose **Open with → Notepad**, and replace `YOUR_PEARL_WALLET` with your Pearl address. Save.
 3. Double-click `start-pearl.bat`.
 
@@ -184,7 +194,7 @@ Clock, power and fan options need Administrator: right-click `start-pearl.bat` �
 ### Linux
 
 ```bash
-curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64
+curl -fL -o azminer https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64
 chmod +x azminer
 ./azminer -a pearl -o prl.kryptex.network:7048 -u YOUR_WALLET.rig1
 ```
@@ -193,20 +203,20 @@ Needs an NVIDIA driver and GLIBC 2.28 or newer. Check which GPUs AZminer sees wi
 
 ## Download
 
-Current version: **v1.3.6** · [all releases and changelogs](https://github.com/azminer-app/azminer/releases)
+Current version: **v1.3.7** · [all releases and changelogs](https://github.com/azminer-app/azminer/releases)
 
 | Platform | File | Requirements |
 | --- | --- | --- |
-| **Windows x86_64** | [azminer-v1.3.6-windows-x86_64.zip](https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-windows-x86_64.zip) | Windows 10/11, NVIDIA driver |
-| **Linux x86_64** | [azminer-v1.3.6-linux-x86_64](https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6-linux-x86_64) | GLIBC 2.28+, NVIDIA driver |
-| **HiveOS** | [azminer-v1.3.6.tar.gz](https://github.com/azminer-app/azminer/releases/download/v1.3.6/azminer-v1.3.6.tar.gz) | HiveOS custom miner bundle |
+| **Windows x86_64** | [azminer-v1.3.7-windows-x86_64.zip](https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-windows-x86_64.zip) | Windows 10/11, NVIDIA driver |
+| **Linux x86_64** | [azminer-v1.3.7-linux-x86_64](https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7-linux-x86_64) | GLIBC 2.28+, NVIDIA driver |
+| **HiveOS** | [azminer-v1.3.7.tar.gz](https://github.com/azminer-app/azminer/releases/download/v1.3.7/azminer-v1.3.7.tar.gz) | HiveOS custom miner bundle |
 
-**New in v1.3.6:** improved Pearl hashrate on NVIDIA GPUs, and support for **NEB** (`-a neb`, launcher `start-neb.bat`, HiveOS algorithm `neb`).
+**New in v1.3.7:** upgraded Pearl and Quantus kernels with a smaller miner-to-pool hashrate gap, and support for **BTX** (`-a btx`, HiveOS algorithm `btx`).
 
 <details>
 <summary><strong>Verify a download (SHA-256)</strong></summary>
 
-Download [SHA256SUMS](https://github.com/azminer-app/azminer/releases/download/v1.3.6/SHA256SUMS) from the same release and keep the original filenames.
+Download [SHA256SUMS](https://github.com/azminer-app/azminer/releases/download/v1.3.7/SHA256SUMS) from the same release and keep the original filenames.
 
 ```bash
 # Linux
@@ -215,7 +225,7 @@ sha256sum --ignore-missing -c SHA256SUMS
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\azminer-v1.3.6-windows-x86_64.zip -Algorithm SHA256
+Get-FileHash .\azminer-v1.3.7-windows-x86_64.zip -Algorithm SHA256
 ```
 
 Compare the hash with the line for that file in `SHA256SUMS`. Download AZminer only from this repository or azminer.app.
@@ -225,6 +235,7 @@ Compare the hash with the line for that file in `SHA256SUMS`. Download AZminer o
 <details>
 <summary><strong>Earlier releases</strong></summary>
 
+- **v1.3.6:** Pearl hashrate up on NVIDIA GPUs; adds NEB (`-a neb`).
 - **v1.3.4:** fixes Quantus on the CMP 30HX.
 - **v1.3.3:** fixes Quantus on RTX 20xx.
 - **v1.3.2:** Pearl hashrate up on RTX 20xx–50xx; Quantus hashrate up on most GPU series.
@@ -243,6 +254,7 @@ Compare the hash with the line for that file in `SHA256SUMS`. Download AZminer o
 | **Vearl** | `-a vearl` | `vearl` | 2% | [azminer.app/vearl](https://azminer.app/vearl) |
 | **Parano1d** | `-a parano1d` | `parano1d` | 2% | [azminer.app/parano1d](https://azminer.app/parano1d) |
 | **NEB** | `-a neb` | `neb` | 2% | |
+| **BTX** | `-a btx` | `btx` | — | |
 
 The dev fee is mined in short, periodic intervals on the developer wallet, and every hashrate published here already includes it. Pool fees are separate and set by each pool.
 
@@ -257,6 +269,7 @@ Any Stratum pool for the coin works. These are the pools AZminer ships with and 
 | **Vearl** | Vearl official | `pool.vearl.org:3333` | | 1% pool fee. Solo port `3366`. Addresses start with `vrl1` |
 | **Parano1d** | Innovlab | `stratum+ssl://stratum.innovlab.cc:19601` | `stratum+ssl://hk2.innovlab.cc:19601` | TLS only. Addresses start with `o1` |
 | **NEB** | Suprnova | `neb.suprnova.cc:7804` | | Used by `start-neb.bat` |
+| **BTX** | btx-pool.com | `btx-pool.com:3334` | | RTX 20 to 50 series and Ampere datacenter GPUs. Speed is shown in episodes per second |
 
 ### Pool address format
 
@@ -295,7 +308,7 @@ azminer -a <coin> -o <pool> -u <wallet>[.worker] [options]
 
 | Option | Value | What it does | Example |
 | --- | --- | --- | --- |
-| `-a`, `-algo` | `pearl`, `quantus`, `vearl`, `parano1d`, `neb` | Coin to mine. **Required.** `pearlhash` also works for Pearl and `qpow-poseidon2` for Quantus | `-a pearl` |
+| `-a`, `-algo` | `pearl`, `quantus`, `vearl`, `parano1d`, `neb`, `btx` | Coin to mine. **Required.** `pearlhash` also works for Pearl and `qpow-poseidon2` for Quantus | `-a pearl` |
 | `-o`, `-pool` | `[scheme://]host:port` | Main pool. **Required.** See [Pool address format](#pool-address-format) | `-o prl.kryptex.network:7048` |
 | `-u`, `-wal` | `wallet` or `wallet.worker` | Your wallet, optionally with a worker name. **Required** | `-u YOUR_WALLET.rig1` |
 | `-worker` | name | Worker name, when `-u` has only the wallet | `-worker rig1` |
@@ -387,14 +400,14 @@ Rules:
 ### Every option (`azminer --help`)
 
 <details>
-<summary><strong>Show the full <code>--help</code> output (v1.3.6)</strong></summary>
+<summary><strong>Show the full <code>--help</code> output (v1.3.7)</strong></summary>
 
 ```text
 USAGE:
   azminer -a <algo> -o <url> -u <wallet.worker> [-p <pass>] [options]
 
 OPTIONS (both -long and --long are accepted):
-  -a, -algo <pearlhash|quantus|parano1d|neb|vearl> algorithm to mine
+  -a, -algo <pearlhash|quantus|parano1d|neb|btx|vearl> algorithm to mine
   -o, -pool <[scheme://]host:port> primary pool
   -u, -wal <wallet>             login; -worker appends a worker name
   -p, -pass <password>          pool password (default: x)
@@ -408,6 +421,9 @@ OPTIONS (both -long and --long are accepted):
   -cclock/-mclock/-powlim/-tt   per-GPU clock, power and fan controls
   -cclock-lock <MHz[,MHz...]>  absolute core-clock lock request (alias --lock-core-clock, -lcc)
   -mclock-lock <MHz[,MHz...]>  absolute memory-clock lock request (alias --lock-memory-clock, -lmc)
+  --vdd <mV[,mV...]>           NVIDIA core voltage target under load (aliases --vddc, --vcore, --vcore-target)
+  --vddoff <mV[,mV...]>        negative NVIDIA core voltage offset (aliases --vo, --vcore-offset)
+  One value applies to all GPUs; use 0 or '*' to skip a CUDA ordinal.
   -fanmin/-fanmax/-fcm/-tmax/-tstop/-tstart  thermal controls
   -resetoc/-leaveoc             OC lifecycle controls
   --cmp-unlock                 install CMP patch if needed; root, Linux
@@ -724,7 +740,7 @@ Find the message from your log in the tables below. Messages are shown as AZmine
 
 | Message | Cause | Fix |
 | --- | --- | --- |
-| `specify -a <algo>` | No coin given | Add `-a pearl` (or `quantus`, `vearl`, `parano1d`, `neb`) |
+| `specify -a <algo>` | No coin given | Add `-a pearl` (or `quantus`, `vearl`, `parano1d`, `neb`, `btx`) |
 | `algo '…' not in this build` / `unknown algorithm` | Misspelled coin | Run `--list-coins` and use a name from it |
 | `-o <url> is required` | No pool | Add `-o host:port` |
 | `-u <wallet.worker> is required` | No wallet | Add `-u YOUR_WALLET.rig1` |
